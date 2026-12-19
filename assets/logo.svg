@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="smv-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a98bff"/>
+      <stop offset=".55" stop-color="#6d3ff2"/>
+      <stop offset="1" stop-color="#4a1fc4"/>
+    </linearGradient>
+    <radialGradient id="smv-hl" cx=".25" cy=".1" r=".9">
+      <stop offset="0" stop-color="#fff" stop-opacity=".3"/>
+      <stop offset=".6" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="url(#smv-bg)"/>
+  <rect width="128" height="128" rx="30" fill="url(#smv-hl)"/>
+  <rect x="20" y="22" width="88" height="62" rx="13" fill="#fff"/>
+  <path d="M55 40.5v25l21-12.5z" fill="#6a3df0" stroke="#6a3df0" stroke-width="7" stroke-linejoin="round"/>
+  <g fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M64 92v14"/>
+    <path d="M54 99l10 10 10-10"/>
+  </g>
+</svg>

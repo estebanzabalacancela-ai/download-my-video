@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://estebanzabalacancela-ai.github.io/download-my-video/sitemap.xml
