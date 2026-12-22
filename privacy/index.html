@@ -35,14 +35,14 @@
 <main id="main">
 <div class="prose">
 <h1>Privacy policy</h1>
-<p class="date">Download My Video · Last updated: December 19, 2026</p>
+<p class="date">Download My Video · Last updated: December 22, 2026</p>
 
 <p><strong>In short:</strong> Download My Video does not collect, send, sell or share any personal data. It has no account, no analytics, no ads and no remote code, and it has no server of its own: videos go straight from the website you are on to your computer.</p>
 
 <h2>What the extension reads</h2>
 <ul>
-  <li><strong>The media a page loads.</strong> While you browse, the extension notices the video files and stream playlists (HLS and DASH) that each tab's player loads: their address, type and size. It also notes the Referer and Origin those requests were sent with, and a player's own authorization header for the same host, so that a download can be made the same way the player made it. It only observes these requests: it never blocks or changes them.</li>
-  <li><strong>The videos on the page, when you open the extension.</strong> When you click its button, it looks at the current tab for its video and audio elements and its video player's playlist: their sources, titles, posters and lengths, to show you every video and quality the page offers.</li>
+  <li><strong>The media a page loads.</strong> While you browse, the extension notices the video files and stream playlists (HLS and DASH) that each tab's player loads: their address, type and size. It also notes the Referer and Origin those requests were sent with, and a player's own authorization header for the same host, so that a download can be made the same way the player made it. It only observes these requests: it never blocks or changes them. To tell what a playlist or a file is, it may ask the same website for it again (for a file, usually only its first bytes).</li>
+  <li><strong>The videos on the page, when you open the extension.</strong> When you click its button, it looks at the current tab for its video and audio elements and its video player's playlist: their sources, titles, posters and lengths, to show you every video and quality the page offers. It also looks for video addresses in the page's own code and in the list of files the page has already loaded. It keeps only the videos it finds.</li>
 </ul>
 <p>This is used only to show you the videos of the page you are on and to download the one you choose. None of it is sent to the developer or to anyone else.</p>
 
@@ -59,8 +59,8 @@
 <h2>Permissions</h2>
 <ul>
   <li><strong>webRequest</strong> and <strong>access to websites</strong>: to notice the videos a page plays and to download the one you choose from the host it is on.</li>
-  <li><strong>scripting</strong>: to list the videos of the current tab when you open the extension.</li>
-  <li><strong>declarativeNetRequest</strong>: while a download runs, to send the video's host the page address it expects, on the extension's own download requests only.</li>
+  <li><strong>scripting</strong>: to list the videos of the current tab when you open the extension, and to read a playlist, the first bytes of a file or a video that only exists inside the page through the page that plays it.</li>
+  <li><strong>declarativeNetRequest</strong>: to send the video's host the page address it expects, on the extension's own requests only: while it reads a playlist or the first bytes of a file, and while a download runs.</li>
   <li><strong>downloads</strong>: to save the file and show its progress; <strong>downloads.open</strong>: to open it when you click "Open".</li>
   <li><strong>offscreen</strong>: a hidden page that joins stream parts into one file and converts audio.</li>
   <li><strong>storage</strong>: your settings and the list of downloads, as described above.</li>
@@ -80,14 +80,14 @@
 
 <h1 id="es" lang="es">Política de privacidad</h1>
 <div lang="es">
-<p class="date">Download My Video · Última actualización: 19 de diciembre de 2026</p>
+<p class="date">Download My Video · Última actualización: 22 de diciembre de 2026</p>
 
 <p><strong>En resumen:</strong> Download My Video no recoge, envía, vende ni comparte ningún dato personal. No tiene cuenta, ni analítica, ni anuncios, ni código remoto, ni servidor propio: los vídeos van directamente de la web en la que estás a tu ordenador.</p>
 
 <h2>Lo que lee la extensión</h2>
 <ul>
-  <li><strong>Los archivos multimedia que carga una página.</strong> Mientras navegas, la extensión detecta los archivos de vídeo y las listas de streams (HLS y DASH) que carga el reproductor de cada pestaña: su dirección, tipo y tamaño. También anota el Referer y el Origin con los que se pidieron, y la cabecera de autorización del propio reproductor para el mismo servidor, para hacer la descarga igual que la hizo el reproductor. Solo observa esas peticiones: nunca las bloquea ni las cambia.</li>
-  <li><strong>Los vídeos de la página, cuando abres la extensión.</strong> Al pulsar su botón, busca en la pestaña actual sus elementos de vídeo y audio y la lista de su reproductor: fuentes, títulos, miniaturas y duraciones, para enseñarte todos los vídeos y calidades que ofrece la página.</li>
+  <li><strong>Los archivos multimedia que carga una página.</strong> Mientras navegas, la extensión detecta los archivos de vídeo y las listas de streams (HLS y DASH) que carga el reproductor de cada pestaña: su dirección, tipo y tamaño. También anota el Referer y el Origin con los que se pidieron, y la cabecera de autorización del propio reproductor para el mismo servidor, para hacer la descarga igual que la hizo el reproductor. Solo observa esas peticiones: nunca las bloquea ni las cambia. Para saber qué es una lista o un archivo, puede volver a pedírselo a la misma web (de un archivo, normalmente solo sus primeros bytes).</li>
+  <li><strong>Los vídeos de la página, cuando abres la extensión.</strong> Al pulsar su botón, busca en la pestaña actual sus elementos de vídeo y audio y la lista de su reproductor: fuentes, títulos, miniaturas y duraciones, para enseñarte todos los vídeos y calidades que ofrece la página. También busca direcciones de vídeo en el código de la página y en la lista de archivos que la página ya ha cargado. Solo conserva los vídeos que encuentra.</li>
 </ul>
 <p>Todo esto se usa solo para mostrarte los vídeos de la página en la que estás y descargar el que elijas. Nada se envía al desarrollador ni a nadie.</p>
 
@@ -104,8 +104,8 @@
 <h2>Permisos</h2>
 <ul>
   <li><strong>webRequest</strong> y <strong>acceso a las webs</strong>: para detectar los vídeos que reproduce una página y descargar el que elijas desde el servidor en el que está.</li>
-  <li><strong>scripting</strong>: para listar los vídeos de la pestaña actual al abrir la extensión.</li>
-  <li><strong>declarativeNetRequest</strong>: mientras dura una descarga, para enviar al servidor del vídeo la dirección de la página que espera, solo en las peticiones de descarga de la propia extensión.</li>
+  <li><strong>scripting</strong>: para listar los vídeos de la pestaña actual al abrir la extensión, y para leer una lista, los primeros bytes de un archivo o un vídeo que solo existe dentro de la página a través de la página que lo reproduce.</li>
+  <li><strong>declarativeNetRequest</strong>: para enviar al servidor del vídeo la dirección de la página que espera, solo en las peticiones de la propia extensión: mientras lee una lista o los primeros bytes de un archivo, y mientras dura una descarga.</li>
   <li><strong>downloads</strong>: para guardar el archivo y mostrar su progreso; <strong>downloads.open</strong>: para abrirlo cuando pulsas «Abrir».</li>
   <li><strong>offscreen</strong>: una página oculta que une las partes de los streams en un archivo y convierte el audio.</li>
   <li><strong>storage</strong>: tus ajustes y la lista de descargas, como se explica arriba.</li>
